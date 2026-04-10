@@ -1,0 +1,43 @@
+# ══════════════════════════════════════════════════════════════════════
+#  Voice Agent — Python Dependencies
+#  Install with:  pip install -r requirements.txt
+# ══════════════════════════════════════════════════════════════════════
+
+# ── LLM client ───────────────────────────────────────────────────────
+ollama>=0.3.0                  # Ollama Python SDK (tool-calling support)
+
+# ── Speech-to-Text ────────────────────────────────────────────────────
+faster-whisper>=1.0.3          # Fast Whisper inference (needs ffmpeg on PATH)
+
+# ── Text-to-Speech ────────────────────────────────────────────────────
+edge-tts>=6.1.9                # Microsoft neural voices (internet required)
+pyttsx3>=2.90                  # Offline TTS fallback (uses SAPI on Windows)
+pygame>=2.5.2                  # MP3 playback for edge-tts output
+
+# ── Audio I/O ─────────────────────────────────────────────────────────
+sounddevice>=0.4.7             # Cross-platform microphone recording
+numpy>=1.24.0                  # Audio buffer math
+
+# ── System automation ─────────────────────────────────────────────────
+pyautogui>=0.9.54              # GUI automation (mouse, keyboard, screenshot)
+keyboard>=0.13.5               # Global hotkey detection (push-to-talk)
+pyperclip>=1.8.2               # Clipboard read/write
+
+# ── System information ────────────────────────────────────────────────
+psutil>=5.9.8                  # CPU, RAM, disk, process info
+
+# ── Windows-specific ──────────────────────────────────────────────────
+pywin32>=306                   # Windows API bindings
+
+# ── Volume control (optional but recommended) ─────────────────────────
+pycaw>=20240210                # Windows audio endpoint control
+comtypes>=1.4.1                # Required by pycaw
+
+# ── Utilities ─────────────────────────────────────────────────────────
+requests>=2.31.0               # HTTP (used internally by ollama/edge-tts)
+python-dotenv>=1.0.0           # Optional: load .env config overrides
+
+# ── Memory & Learning (stdlib only — no extra pip install needed) ──────
+# sqlite3  → built into Python
+# json     → built into Python
+# re       → built into Python
